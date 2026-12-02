@@ -28,6 +28,18 @@ quien crea la sala abre el puerto **7777 UDP** en su router (el juego
 intenta hacerlo solo). Si no se puede, sirve una VPN para juegos (Radmin
 VPN, ZeroTier o Tailscale).
 
+## Reportar problemas
+
+Si algo falla o se traba, mandale a Agustin una captura y estos archivos:
+
+- **Registro del juego:** `%APPDATA%\Godot\app_userdata\Umbral\logs\godot.log`
+  (el último; los anteriores tienen la fecha en el nombre).
+- **Grabación de la partida** (solo en la PC de quien creó la sala):
+  `%APPDATA%\Godot\app_userdata\Umbral\partidas\`
+
+Para abrir la carpeta, pegá la dirección en la barra del Explorador de
+archivos (o en Win + R) y apretá Enter. Contá también qué estabas haciendo,
+en qué minuto de la partida y qué versión tenés (aparece en el menú).
 ## Estado
 
 Versión alpha: cosas por ajustar. Si encontrás un error o algo se siente
